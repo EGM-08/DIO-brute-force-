@@ -219,4 +219,5 @@ As técnicas demonstradas não devem ser utilizadas contra sistemas, redes ou se
 
 ## 👨‍💻 Autor
 
-Projeto desenvolvido como parte dos estudos práticos em Cibersegurança, com foco em reconhecimento, enumeração, autenticação e auditoria de segurança.
+Projeto desenvolvido por Enzo Galban, como parte dos estudos práticos em Cibersegurança, com foco em reconhecimento, enumeração, autenticação e auditoria de segurança.
+
