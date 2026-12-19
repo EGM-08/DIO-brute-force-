@@ -65,7 +65,7 @@ A etapa de reconhecimento teve como objetivo identificar os serviços disponíve
 O Nmap foi utilizado para identificar portas abertas, serviços e versões:
 
 ```bash
-nmap -sV -p 21,22,80,445,129 192.168.56.102
+nmap -sV -p 21,22,80,139,445 192.168.56.102
 ```
 
 Foram identificados, entre outros, os seguintes serviços:
@@ -77,7 +77,7 @@ Foram identificados, entre outros, os seguintes serviços:
 | 80/tcp | HTTP | Apache httpd 2.2.8 |
 | 445/tcp | SMB | Samba smbd 3.X - 4.X |
 
-A porta 129/tcp apareceu como fechada. Essa etapa permitiu selecionar os serviços FTP, HTTP e SMB para os testes seguintes.
+A porta 139/tcp, do serviço NetBIOS associado ao SMB, também foi incluída na verificação. Essa etapa permitiu selecionar os serviços FTP, HTTP e SMB para os testes seguintes.
 
 ![Enumeração de serviços com Nmap](images/02-nmap.jpg)
 
